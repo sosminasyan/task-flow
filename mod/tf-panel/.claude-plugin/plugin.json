@@ -1,0 +1,8 @@
+{
+  "name": "tf-panel",
+  "version": "2.1.0",
+  "description": "Task-Flow: mode buttons above the prompt, a context meter and a panel (agents, usage, models, projects, questions)",
+  "types": "./types/index.d.ts",
+  "author": { "name": "Task-Flow contributors" },
+  "license": "MIT"
+}

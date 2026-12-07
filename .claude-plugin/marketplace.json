@@ -1,0 +1,17 @@
+{
+  "name": "task-flow",
+  "owner": { "name": "Task-Flow contributors" },
+  "metadata": { "description": "Task-Flow: a Claude Code plugin and Claude Desktop mod for running large projects with Claude almost hands-free" },
+  "plugins": [
+    {
+      "name": "taskflow",
+      "source": "./plugin",
+      "description": "Task-Flow: tasks with project memory, model routing, git protection, usage limit tracking"
+    },
+    {
+      "name": "tf-panel",
+      "source": "./mod/tf-panel",
+      "description": "Task-Flow panel for Claude Desktop: mode buttons, context meter, tabs"
+    }
+  ]
+}

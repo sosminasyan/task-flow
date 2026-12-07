@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" SessionStart", "timeout": 30 } ] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" UserPromptSubmit", "timeout": 20 } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Bash|PowerShell|Edit|Write|MultiEdit|NotebookEdit|Agent|Task|WebSearch|WebFetch",
+        "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" PreToolUse", "timeout": 10 } ] }
+    ],
+    "PostToolUse": [
+      { "matcher": "Bash|PowerShell|Edit|Write|MultiEdit|NotebookEdit|Agent|Task|Read|Grep|Glob|mcp__plugin_taskflow_tf__.*",
+        "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" PostToolUse", "timeout": 20 } ] }
+    ],
+    "SubagentStop": [
+      { "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" SubagentStop", "timeout": 20 } ] }
+    ],
+    "PreCompact": [
+      { "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" PreCompact", "timeout": 20 } ] }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" Stop", "timeout": 20 } ] }
+    ],
+    "SessionEnd": [
+      { "hooks": [ { "type": "command", "command": "python -S -E \"${CLAUDE_PLUGIN_ROOT}/lib/tf/hooks.py\" SessionEnd", "timeout": 20 } ] }
+    ]
+  }
+}

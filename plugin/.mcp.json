@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tf": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/lib/tf/mcp_server.py"]
+    }
+  }
+}

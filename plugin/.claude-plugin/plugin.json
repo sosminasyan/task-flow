@@ -1,0 +1,7 @@
+{
+  "name": "taskflow",
+  "version": "2.1.0",
+  "description": "Task-Flow: tasks with project memory, a task store, model routing, git protection and usage limit tracking.",
+  "author": { "name": "Task-Flow contributors" },
+  "license": "MIT"
+}
